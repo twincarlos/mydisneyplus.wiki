@@ -27,6 +27,12 @@
 `DELETE /api/profiles/profile_id`
 * Deletes an existing user profile.
 
+`GET /api/profiles/profile_id/favorite/content_id`
+* Favorites a movie or show.
+
+`GET /api/profiles/profile_id/unfavorite/content_id`
+* Removes a movie or show from user profile's favorites.
+
 ## Contents
 `GET /api/contents`
 * Returns every content available to a logged-in user.
