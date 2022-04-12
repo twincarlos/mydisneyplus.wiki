@@ -18,20 +18,7 @@ As a current, logged-in user, I want to be able to...
 * U - Update a movie or show I created in case I misspell its name or added the wrong media or thumbnail.
 * D - Delete a movie or show I created in case I no longer want other users to be able to find it.
 
-## Seasons
-As a current, logged-in user, I want to be able to...
-* C - Add seasons to a show I created so that it's easier for users to keep track of where they are at should the show contain too many episodes.
-* R - See seasons from shows I or other users have created so that I can keep track of where I last left off.
-* D - Delete a season from a show I've created in case other users don't find it entertaining.
-
-## Episodes
-As a current, logged-in user, I want to be able to...
-* C - Add episodes to a season from a show I've created to give users who are enjoying my show more content to watch.
-* R - See episodes from shows I or other users have created to entertain myself.
-* U - Update the details of an episode from a show I've created in case they don't reflect very well what the episode is about.
-* D - Delete an episode from a show I've created in case users no longer find it entertaining to watch.
-
-## Favorite
+## Favorites
 As a current, logged-in user, I want to be able to...
 * C - Save a movie or show I find entertaining on my "favorites" list so that I can easily find it later.
 * R - See all movies or shows I have saved as "favorite" so that I can easily find it.
